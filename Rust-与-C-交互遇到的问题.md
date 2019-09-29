@@ -2,3 +2,5 @@
 
 
 https://users.rust-lang.org/t/how-to-return-byte-array-from-rust-function-to-ffi-c/18136/4
+
+https://blog.csdn.net/allwefantasy/article/details/89442758
